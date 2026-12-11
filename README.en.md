@@ -2,6 +2,10 @@
 
 [中文](README.md) · **English**
 
+Everything I build carries an opinion — it doesn't need everyone to agree with it.
+
+The opinion behind my interactive courseware: **learning should happen through play**. Teaching with AI is not re-presenting content in a different form — it is bringing into the classroom the content and formats that always belonged there but could never be presented, for lack of ability or resources. It's a supplement to teaching.
+
 Three things I'm working on:
 
 - 📚 **AI courses** — so anyone can put AI to use. No theory-first, just getting things done.

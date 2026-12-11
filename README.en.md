@@ -1,4 +1,4 @@
-# Hi, I'm jjf 👋
+# Hi, I'm 江老师 👋
 
 [中文](README.md) · **English**
 

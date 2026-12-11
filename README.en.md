@@ -2,7 +2,7 @@
 
 [中文](README.md) · **English**
 
-Everything I build carries an opinion — it doesn't need everyone to agree with it.
+Every product I make exists to express an opinion — it doesn't need everyone to agree with it.
 
 The opinion behind my AI course: **learning AI is not about understanding AI in every aspect — that's meaningless. What matters is how AI makes you more efficient in your own scenarios.** So the course teaches concrete scenarios only, each one explored by myself or worked out with partners.
 
